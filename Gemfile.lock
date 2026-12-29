@@ -7,19 +7,19 @@ GEM
     ast (2.4.3)
     base64 (0.3.0)
     bigdecimal (4.1.4)
-    bridgetown (2.2.2)
-      bridgetown-builder (= 2.2.2)
-      bridgetown-core (= 2.2.2)
-      bridgetown-foundation (= 2.2.2)
-      bridgetown-paginate (= 2.2.2)
-    bridgetown-builder (2.2.2)
-      bridgetown-core (= 2.2.2)
-    bridgetown-core (2.2.2)
+    bridgetown (2.2.3)
+      bridgetown-builder (= 2.2.3)
+      bridgetown-core (= 2.2.3)
+      bridgetown-foundation (= 2.2.3)
+      bridgetown-paginate (= 2.2.3)
+    bridgetown-builder (2.2.3)
+      bridgetown-core (= 2.2.3)
+    bridgetown-core (2.2.3)
       addressable (~> 2.4)
       amazing_print (~> 1.2)
       base64 (>= 0.3)
       bigdecimal (>= 3.2)
-      bridgetown-foundation (= 2.2.2)
+      bridgetown-foundation (= 2.2.3)
       csv (~> 3.2)
       erubi (~> 1.9)
       faraday (~> 2.0)
@@ -34,7 +34,7 @@ GEM
       rack (>= 3.0)
       rackup (~> 2.0)
       rake (>= 13.0)
-      roda (~> 3.46)
+      roda (~> 3.108)
       rouge (>= 3.0, < 5.0)
       samovar (= 2.4.1)
       securerandom (~> 0.4)
@@ -45,13 +45,13 @@ GEM
       zeitwerk (>= 2.7.3)
     bridgetown-feed (4.0.0)
       bridgetown (>= 1.2.0)
-    bridgetown-foundation (2.2.2)
+    bridgetown-foundation (2.2.3)
       dry-inflector (>= 1.0)
       hash_with_dot_access (~> 2.0)
       inclusive (~> 1.0)
       zeitwerk (~> 2.5)
-    bridgetown-paginate (2.2.2)
-      bridgetown-core (= 2.2.2)
+    bridgetown-paginate (2.2.3)
+      bridgetown-core (= 2.2.3)
     bridgetown-seo-tag (7.0.1)
       bridgetown (>= 1.3)
     bridgetown-sitemap (3.0.3)
@@ -65,7 +65,7 @@ GEM
       fiber-annotation
       fiber-local (~> 1.1)
       json
-    csv (3.3.8)
+    csv (3.3.9)
     dry-inflector (1.3.1)
     erb (6.1.0)
     erubi (1.13.1)
@@ -173,7 +173,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
@@ -261,19 +261,19 @@ CHECKSUMS
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
-  bridgetown (2.2.2) sha256=3240782f693c34087ee387cfb5d11036a4ddd4c9bfbfc090e6122d51f50e8a1f
-  bridgetown-builder (2.2.2) sha256=dd07b3d3da84888e34747fefaf3869e7c23689ac5ace33c1ec17e145007b41ae
-  bridgetown-core (2.2.2) sha256=0997587871c7e06a979fd7530fc93f852eededb25cb6ee117e5107acda49ff7d
+  bridgetown (2.2.3) sha256=edd4b7aa3c5452cce2f13df4496c7cc99673d7738e4016b70a5f62258ba15204
+  bridgetown-builder (2.2.3) sha256=775baf35c35079ee7ef84d9897f0bacd5076d54248975c70ad9eaf8d11cd9a5a
+  bridgetown-core (2.2.3) sha256=3a8f48fcc9b778b8c140023708792d10d642c6035112fda7bdf96a0870bdfea3
   bridgetown-feed (4.0.0) sha256=bd41d17f34a8bbaac8db66fe89a91b3959e797a24551ab695e899a89994ae6bb
-  bridgetown-foundation (2.2.2) sha256=7275e87f4d36a09e51bb7c9f7d3b92eac4539b606fb722975edcb4853074df65
-  bridgetown-paginate (2.2.2) sha256=0aa8dffa779b5f53db4a9d7e36c27d7cf2d7c0f9845a1ee2c004296814e8f4fb
+  bridgetown-foundation (2.2.3) sha256=c6de248d6ddbdcb5b2e00cf8a3952d937e405a90036611c25691ff90cf84ee02
+  bridgetown-paginate (2.2.3) sha256=0a4912347becd43c2a89db14aeeb56934ac415841546d2df2337a9a8d18f35be
   bridgetown-seo-tag (7.0.1) sha256=bc876c646822c392ce14123d111bdc2a62f05f5a14fa86c3d42e269900b02e5b
   bridgetown-sitemap (3.0.3) sha256=f6abfa501cab5f12690f818a4f7a82def1ce353d4b3581226821f5c1fa5ffbc8
   bridgetown-svg-inliner (3.0.0) sha256=03d68674c0bece298935b9d82782f68846f9d94d3033212fc7872b9de6b5632f
   bundler (4.1.4) sha256=06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
   console (1.38.0) sha256=35b82f59130e95e9be6b832d9e539c8b3988fc192e4a8e9a86ab4922f44ad5de
-  csv (3.3.8) sha256=1cac2923c8aace44c53f43953ab4ba38f347f4edccccec31c1e6036c09bf8a07
+  csv (3.3.9) sha256=47e18b181c09dcff6e2dfb161fefffcfa0c595883d417106f9e474f5e87d8ca7
   dry-inflector (1.3.1) sha256=7fb0c2bb04f67638f25c52e7ba39ab435d922a3a5c3cd196120f63accb682dcc
   erb (6.1.0) sha256=23b3069b7da84f36519eb4a18f40bb8e79b98efa9afacdaaf19e39eff350037b
   erubi (1.13.1) sha256=a082103b0885dbc5ecf1172fede897f9ebdb745a4b97a5e8dc63953db1ee4ad9
@@ -343,7 +343,7 @@ CHECKSUMS
   rb-fsevent (0.11.2) sha256=43900b972e7301d6570f64b850a5aa67833ee7d87b458ee92805d56b7318aefe
   rb-inotify (0.11.1) sha256=a0a700441239b0ff18eb65e3866236cd78613d6b9f78fea1f9ac47a85e47be6e
   rbs (4.4.0) sha256=4e33e5fb6735a0a0bae8acc726c34f0cc404c47dd0895ec27c0b317f59b5463a
-  rdoc (8.1.0) sha256=befc37880a5cfd36dcb176c748b5fd5ee39dd3536a75e81824e4972ce230f60a
+  rdoc (8.2.0) sha256=c5dd59a5bec8d5eb2fda9e1de9fa9613576039ee42eaf73d209e2fb6cc67d70c
   regexp_parser (2.13.4) sha256=1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   rexml (3.5.2) sha256=29fd9a1f0562a45eb9c4244d814731bac8371e587d22bf4a10ba472222640d0a
