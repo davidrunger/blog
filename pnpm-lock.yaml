@@ -22,8 +22,8 @@ importers:
         specifier: ^0.28.2
         version: 0.28.2
       glob:
-        specifier: ^15.0.10
-        version: 15.0.10
+        specifier: ^15.0.12
+        version: 15.0.12
       postcss:
         specifier: ^8.5.35
         version: 8.5.35
@@ -219,8 +219,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.10':
-    resolution: {integrity: sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==}
+  '@isaacs/nonrecursive-glob-match@1.1.11':
+    resolution: {integrity: sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -779,8 +779,8 @@ packages:
   glob-to-regexp@0.4.1:
     resolution: {integrity: sha512-lkX1HJXwyMcprw/5YUZc2s7DrpAiHB21/V+E1rHUrVNokkvB6bqMzT0VfV6/86ZNabt1k14YOIaT7nDvOX3Iiw==}
 
-  glob@15.0.10:
-    resolution: {integrity: sha512-hl78sqljbrc9wePN2ymY7j+5MHz9cke4ts6N8mz319Iviiky46bDXhtP1mInQgxegnnF87aINzYCv+JKpPxA2Q==}
+  glob@15.0.12:
+    resolution: {integrity: sha512-Ahx4V6mD0SUirAdkdd/PyxUIsoO0GOJH2gdqqkd6/X/6dGVay2G64j9V3hcFMRFEhCPLdXE3UXjV6dmDaWfi6w==}
     engines: {node: 20 || >=22}
 
   glob@7.2.3:
@@ -1052,8 +1052,8 @@ packages:
     resolution: {integrity: sha512-Ysbi9uYW9hFyfrThdDEQuykN4Ey6BuwPD2kpI5ES/nFTDn/98yxYNLZJcgUAKPT/mcrLLKaGzJR9YVxJrIdASQ==}
     engines: {node: '>=8'}
 
-  minimatch@11.0.22:
-    resolution: {integrity: sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==}
+  minimatch@11.0.23:
+    resolution: {integrity: sha512-WHiydKyU5ZyO/Oyu3Cvgzx/P6Gxh8B7Gef9f+AprkOKVyFkCFuxPxvf1zCG1RUiQ1XkKINqazRCtpQSWgAm4Hw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -1482,7 +1482,7 @@ snapshots:
       protobufjs: 7.6.6
       yargs: 17.7.3
 
-  '@isaacs/nonrecursive-glob-match@1.1.10': {}
+  '@isaacs/nonrecursive-glob-match@1.1.11': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -2156,9 +2156,9 @@ snapshots:
 
   glob-to-regexp@0.4.1: {}
 
-  glob@15.0.10:
+  glob@15.0.12:
     dependencies:
-      minimatch: 11.0.22
+      minimatch: 11.0.23
       path-scurry: 4.1.5
 
   glob@7.2.3:
@@ -2393,9 +2393,9 @@ snapshots:
   mimic-fn@3.1.0:
     optional: true
 
-  minimatch@11.0.22:
+  minimatch@11.0.23:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.10
+      '@isaacs/nonrecursive-glob-match': 1.1.11
       brace-expansion: 5.1.6
 
   minimatch@3.1.5:
